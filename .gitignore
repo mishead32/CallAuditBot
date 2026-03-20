@@ -1,0 +1,7 @@
+.env
+credentials.json
+audio_files/
+audio_hashes.json
+bot.log
+__pycache__/
+*.pyc
